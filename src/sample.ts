@@ -1,15 +1,14 @@
 const author = {
-  name: `Angela`,
-  nickname: `angie`,
-  tiktok: `https://www.tiktok.com/@indieteamofone`,
+  name: `HAMZA MUNIR`,
+  nickname: `HAMZA`,
   ig: `https://www.instagram.com/indieteamofone/`,
   x: `https://x.com/indieteamofone`,
-  email: "mailto:anthonylannn@gmail.com",
+  email: "mailto:77hamzamunir@gmail.com",
 };
 
 const buy = {
-  title: `See on Github`,
-  link: `https://github.com/anthonylan/angie`,
+  title: `Get Started`,
+  link: `mailto:77hamzamunir@gmail.com`,
 };
 
 export { author, buy };
